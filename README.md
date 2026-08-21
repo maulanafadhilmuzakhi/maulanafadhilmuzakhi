@@ -1,4 +1,14 @@
-## Hi there 👋
+# Halo semua! 
+
+Perkenalkan nama saya **Maulana Fadhil Muzakhi**.<br>
+
+Saya seorang **Fullstack Developer** 
+
+Saya bertanggung jawab pada kualitas materi iOS dengan dibekali [sertifikasi dari University of Toronto](https://www.coursera.org/account/accomplishments/specialization/CLKJD8XBXJ3M).<br>
+
+Saya juga memiliki gelar Google Associate Android Developer sejak 2019.<br>
+
+Jika kamu tertarik untuk berkenalan denganku, silakan ikuti akun [Linkedin](https://www.linkedin.com/in/maulana-fadhil-muzakhi-6302b142b/)ku ya.
 
 <!--
 **maulanafadhilmuzakhi/maulanafadhilmuzakhi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
